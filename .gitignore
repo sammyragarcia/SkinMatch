@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.env.*
+*.log
+.venv/
+venv/
+
+# Archivos de datos grandes (no subir a Git)
+backend/qubo_input.json
+backend/qubo_input_data.py
+backend/qubo_input_data_small.py
+backend/cleaned_facial_catalog.csv
+backend/1-200.csv
